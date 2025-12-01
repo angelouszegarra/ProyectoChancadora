@@ -1,0 +1,12 @@
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Domain\bin\Debug\net8.0\Chancadora.Domain.deps.json
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Domain\bin\Debug\net8.0\Chancadora.Domain.dll
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Domain\bin\Debug\net8.0\Chancadora.Domain.pdb
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Domain\obj\Debug\net8.0\Chancadora.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Domain\obj\Debug\net8.0\Chancadora.Domain.AssemblyInfoInputs.cache
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Domain\obj\Debug\net8.0\Chancadora.Domain.AssemblyInfo.cs
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Domain\obj\Debug\net8.0\Chancadora.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Domain\obj\Debug\net8.0\Chancadora.Domain.sourcelink.json
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Domain\obj\Debug\net8.0\Chancadora.Domain.dll
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Domain\obj\Debug\net8.0\refint\Chancadora.Domain.dll
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Domain\obj\Debug\net8.0\Chancadora.Domain.pdb
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Domain\obj\Debug\net8.0\ref\Chancadora.Domain.dll

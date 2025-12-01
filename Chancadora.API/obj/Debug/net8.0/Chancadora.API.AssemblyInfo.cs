@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Chancadora.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f16f21b1bbbb8194b9ecff733c5f2d137b1e7edb")]
 [assembly: System.Reflection.AssemblyProductAttribute("Chancadora.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Chancadora.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

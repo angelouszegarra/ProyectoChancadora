@@ -1,0 +1,16 @@
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\bin\Debug\net8.0\Chancadora.Application.deps.json
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\bin\Debug\net8.0\Chancadora.Application.dll
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\bin\Debug\net8.0\Chancadora.Application.pdb
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\bin\Debug\net8.0\Chancadora.Domain.dll
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\bin\Debug\net8.0\Chancadora.Domain.pdb
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\obj\Debug\net8.0\Chancadora.Application.csproj.AssemblyReference.cache
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\obj\Debug\net8.0\Chancadora.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\obj\Debug\net8.0\Chancadora.Application.AssemblyInfoInputs.cache
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\obj\Debug\net8.0\Chancadora.Application.AssemblyInfo.cs
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\obj\Debug\net8.0\Chancadora.Application.csproj.CoreCompileInputs.cache
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\obj\Debug\net8.0\Chancadora.Application.sourcelink.json
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\obj\Debug\net8.0\Chancado.65A9B684.Up2Date
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\obj\Debug\net8.0\Chancadora.Application.dll
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\obj\Debug\net8.0\refint\Chancadora.Application.dll
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\obj\Debug\net8.0\Chancadora.Application.pdb
+C:\Users\Angelous\RiderProjects\ChancadoraApp\Chancadora.Application\obj\Debug\net8.0\ref\Chancadora.Application.dll
